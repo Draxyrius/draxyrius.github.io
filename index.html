@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DRX OS | Eficiência Absoluta. Produtividade Sólida.</title>
+<meta name="description" content="DRX OS é o Debian 13 otimizado para o usuário final, com Xfce 4.20, para estações de trabalho, órgãos públicos e hardware legado.">
+<style>
+:root{--bg:#000;--surface:#0a0f0e;--border:#17302b;--drx-aqua:#55EDCB;--drx-petroleo:#008080;--text:#f0f0f0;--muted:#9db8b2;--font:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--mono:ui-monospace,"Courier New",monospace}
+body.claro{--bg:#f4f8f7;--surface:#fff;--border:#cfe3de;--text:#10201c;--muted:#47625c}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--bg);color:var(--text);font-family:var(--font);line-height:1.6}
+a{color:inherit;text-decoration:none}
+nav{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1rem 5%;border-bottom:1px solid var(--border);position:sticky;top:0;background:var(--bg);z-index:10;flex-wrap:wrap}
+.logo{font-family:var(--mono);font-size:1.4rem;font-weight:700;letter-spacing:2px}.logo span{color:var(--drx-aqua)}
+.nav-links{display:flex;gap:1.4rem;font-size:.85rem;text-transform:uppercase;letter-spacing:1px;flex-wrap:wrap}
+.nav-links a:hover{color:var(--drx-aqua)}
+button.tema{background:none;border:1px solid var(--drx-petroleo);color:var(--drx-aqua);padding:.35rem .8rem;border-radius:50px;cursor:pointer;font:inherit;font-size:.8rem}
+.hero{padding:5rem 5% 4rem;text-align:center;max-width:1000px;margin:auto}
+.hero img{width:min(560px,90%);border-radius:12px;margin-bottom:2rem}
+.badge{display:inline-block;border:1px solid var(--drx-aqua);color:var(--drx-aqua);border-radius:50px;padding:.25rem 1rem;font-size:.78rem;text-transform:uppercase;letter-spacing:1.5px;margin-bottom:1.4rem}
+h1{font-size:clamp(2.2rem,6vw,4rem);line-height:1.1;margin-bottom:1.2rem}
+.hero p{color:var(--muted);max-width:720px;margin:0 auto 2.4rem;font-size:1.12rem}
+.btn{display:inline-block;border:2px solid var(--drx-aqua);color:var(--drx-aqua);padding:.95rem 2.2rem;font-weight:700;text-transform:uppercase;letter-spacing:1px}
+.btn:hover{background:var(--drx-aqua);color:#000}
+.specs{display:flex;justify-content:center;flex-wrap:wrap;gap:1.4rem;margin-top:2.2rem;font-family:var(--mono);font-size:.85rem;color:var(--muted)}
+.specs span::before{content:"> ";color:var(--drx-aqua)}
+section{padding:4.5rem 5%}
+.alt{background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+h2{text-align:center;font-size:2rem;margin-bottom:.6rem}
+.sub{text-align:center;color:var(--muted);margin-bottom:2.6rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:1.6rem;max-width:1150px;margin:auto}
+.card{border:1px solid var(--border);padding:2rem;background:var(--bg)}
+.card h3{color:var(--drx-aqua);font-family:var(--mono);margin-bottom:.8rem}
+.card p{color:var(--muted);font-size:.95rem}
+.card a{color:var(--drx-aqua);font-weight:600}
+.light{max-width:800px;margin:auto;text-align:center;border:1px dashed var(--muted);padding:3rem 2rem}
+footer{text-align:center;padding:2.6rem 5%;color:var(--muted);font-size:.88rem;border-top:1px solid var(--border)}
+footer a{color:var(--drx-aqua)}
+</style>
+</head>
+<body>
+<nav>
+  <div class="logo">DRX<span>_OS</span></div>
+  <div class="nav-links">
+    <a href="#recursos">Recursos</a><a href="#baixar">Baixar</a><a href="#ferramentas">Ferramentas</a>
+    <a href="#comunidade">Comunidade</a><a href="https://github.com/Draxyrius/drx-os">GitHub</a>
+    <button class="tema" onclick="document.body.classList.toggle('claro')">Tema claro/escuro</button>
+  </div>
+</nav>
+<header class="hero" id="baixar">
+  <div><span class="badge">Beta para testadores</span></div>
+  <h1>Produtividade Sólida.<br>Eficiência Absoluta.</h1>
+  <p>O DRX OS é o Debian 13 otimizado para o usuário final, com Xfce 4.20, pensado para órgãos públicos, estações de trabalho e computadores que o mercado já declarou mortos. A máquina mais verde é aquela que já existe.</p>
+  <a class="btn" href="https://github.com/Draxyrius/drx-os/releases">Baixar o Beta (64-bit)</a>
+  <div class="specs"><span>Debian 13 Trixie</span><span>Xfce 4.20</span><span>PT-BR e ABNT2</span><span>Sem telemetria</span></div>
+</header>
+<section class="alt" id="recursos">
+  <h2>Pronto para o trabalho</h2>
+  <p class="sub">Posições familiares, desempenho primeiro e nada de terminal para o usuário final.</p>
+  <div class="grid">
+    <div class="card"><h3>&gt; WebApps de escritório</h3><p>WhatsApp Web, documentos e planilhas em nuvem com acesso rápido pelo menu, sem pesar a máquina.</p></div>
+    <div class="card"><h3>&gt; Kit de sobrevivência</h3><p>Atualização gráfica, PDF, compactação, impressão e rede funcionando fora da caixa.</p></div>
+    <div class="card"><h3>&gt; Anti-obsolescência</h3><p>Sem Snap forçado, sem inchaço e sem telemetria. Economia circular aplicada à TI.</p></div>
+  </div>
+</section>
+<section id="ferramentas">
+  <h2>Ferramentas DRX</h2>
+  <p class="sub">Scripts próprios, auditáveis, em pacote .deb com fonte aberta.</p>
+  <div class="grid">
+    <div class="card"><h3>drx-update</h3><p>Atualizador gráfico em Bash, YAD e Polkit, com log do APT ao vivo.</p><p><a href="https://github.com/Draxyrius/drx-os/tree/main/tools/drx-update">Ver código e baixar</a></p></div>
+    <div class="card"><h3>drx-theme-switcher</h3><p>Perfil visual completo em um clique: tema, ícones, papel de parede e painel.</p><p><a href="https://github.com/Draxyrius/drx-os/tree/main/tools/drx-theme-switcher">Ver o projeto</a></p></div>
+    <div class="card"><h3>Wallpapers leves</h3><p>Coleção oficial enxuta, feita para não inchar a ISO.</p><p><a href="https://github.com/Draxyrius/drx-os/tree/main/wallpapers">Ver a coleção</a></p></div>
+  </div>
+</section>
+<section class="alt" id="comunidade">
+  <h2>Comunidade e testes</h2>
+  <p class="sub">Conversa em um lugar, defeito em outro. Sem bagunça.</p>
+  <div class="grid">
+    <div class="card"><h3>Discussões</h3><p>Ajuda, ideias, anúncios e conversa geral com outros testadores.</p><p><a href="https://github.com/Draxyrius/drx-os/discussions">Entrar nas discussões</a></p></div>
+    <div class="card"><h3>Issues</h3><p>Bug reproduzível e relato de teste em hardware real, com modelo pronto.</p><p><a href="https://github.com/Draxyrius/drx-os/issues">Relatar um problema</a></p></div>
+    <div class="card"><h3>Hardware testado</h3><p>Do Core 2 Duo municipal ao FX-6300: onde o DRX OS já roda.</p><p><a href="https://github.com/Draxyrius/drx-os/blob/main/docs/hardware-testado.md">Ver a tabela</a></p></div>
+  </div>
+</section>
+<section>
+  <div class="light">
+    <h2>DRX <span style="color:var(--drx-aqua)">Light</span></h2>
+    <p style="font-family:var(--mono);color:var(--drx-aqua);margin-bottom:1rem">[ LXQt / Openbox ]</p>
+    <p>A segunda frente do projeto: leveza extrema para recuperar hardware severamente obsoleto, abaixo do Core 2 Duo.</p>
+  </div>
+</section>
+<footer>
+  <p>© 2026 Projeto DRX OS. Arquitetado por Rodrigo da Costa (Draxyrius).</p>
+  <p>Software livre. Sem rastreamento, sem telemetria. <a href="origens/">História do projeto</a></p>
+</footer>
+</body>
+</html>
