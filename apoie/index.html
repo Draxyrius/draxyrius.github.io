@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Apoie o DRX OS | Pix e apoio internacional</title>
+<meta name="description" content="Apoie o DRX OS, projeto Linux livre contra o descarte. Pix da Draxyrius Tecnologia no Brasil e canal internacional em ativação.">
+<style>
+:root{--bg:#000;--surface:#0a0f0e;--card:#050807;--border:#1d3a34;--text:#f4f8f7;--muted:#b7cdc7;--accent:#55EDCB;--accent-strong:#55EDCB;--on-accent:#000;--logo-main:#fff;--logo-accent:#55EDCB;--font:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--mono:ui-monospace,"Courier New",monospace}
+:root.claro{--bg:#f4f8f7;--surface:#fff;--card:#fff;--border:#9fc4ba;--text:#0B1215;--muted:#33454d;--accent:#008080;--accent-strong:#006666;--on-accent:#fff;--logo-main:#0B1215;--logo-accent:#008080}
+*{margin:0;padding:0;box-sizing:border-box}body{background:var(--bg);color:var(--text);font-family:var(--font);line-height:1.6}a{color:var(--accent-strong);text-decoration:none}nav{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1rem 5%;border-bottom:1px solid var(--border);flex-wrap:wrap}.logo{font-family:var(--mono);font-size:1.4rem;font-weight:700;letter-spacing:2px;color:var(--logo-main)}.logo .os{color:var(--logo-accent)}.nav-links{display:flex;gap:1.4rem;font-size:.85rem;text-transform:uppercase;letter-spacing:1px;flex-wrap:wrap;align-items:center}.nav-links a{color:var(--text)}button.tema,button.copiar{background:var(--surface);border:1px solid var(--accent);color:var(--accent-strong);padding:.45rem .9rem;border-radius:50px;cursor:pointer;font:inherit;font-size:.85rem}main{max-width:980px;margin:auto;padding:4rem 5%}h1{font-size:clamp(2.2rem,6vw,3.8rem);line-height:1.1;margin-bottom:1rem}h2{font-size:1.7rem;margin:2.4rem 0 .8rem}p{color:var(--muted);margin-bottom:1rem}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.6rem;margin-top:2rem}.card{border:1px solid var(--border);background:var(--card);padding:2rem}.card h2{margin-top:0;color:var(--accent-strong);font-family:var(--mono);font-size:1.25rem}.qr{background:#fff;padding:1rem;max-width:340px;margin:1rem auto}.qr img{display:block;width:100%;height:auto}code{font-family:var(--mono);color:var(--accent-strong);word-break:break-all}pre{white-space:pre-wrap;word-break:break-all;background:var(--surface);border:1px solid var(--border);padding:1rem;color:var(--text);font-family:var(--mono);font-size:.82rem;margin:.8rem 0}footer{text-align:center;padding:2.6rem 5%;color:var(--muted);font-size:.88rem;border-top:1px solid var(--border)}footer a{color:var(--accent-strong)}
+</style>
+<script>try{if(localStorage.getItem("drx-tema")==="claro")document.documentElement.classList.add("claro")}catch(e){}</script>
+</head>
+<body>
+<nav><a class="logo" href="../">DRX <span class="os">OS</span></a><div class="nav-links"><a href="../">Início</a><a href="https://github.com/Draxyrius/drx-os">GitHub</a><button class="tema" id="tema-btn" aria-pressed="false">Tema claro/escuro</button></div></nav>
+<main>
+<h1>Apoie o DRX OS</h1>
+<p>O DRX OS é um projeto independente, livre e em desenvolvimento. Se ele ajudou você, sua escola ou seu ambiente de trabalho a manter um computador vivo, considere apoiar a manutenção do projeto.</p>
+<p>Apoio financeiro ajuda a pagar tempo de desenvolvimento, testes em hardware real, documentação, hospedagem, domínio, ferramentas e reposição de peças do laboratório.</p>
+<div class="grid">
+<section class="card"><h2>Brasil: Pix</h2><div class="qr"><img src="pix-draxyrius.svg" alt="QR Code Pix da Draxyrius Tecnologia"></div><p>Chave Pix aleatória da Draxyrius Tecnologia:</p><pre id="chave">e307a43d-01e7-46d5-8eb7-d2ab4662f01b</pre><button class="copiar" data-copy="chave">Copiar chave</button><p style="margin-top:1rem">Pix copia e cola:</p><pre id="payload">00020126580014BR.GOV.BCB.PIX0136e307a43d-01e7-46d5-8eb7-d2ab4662f01b5204000053039865802BR592566.360.331 RODRIGO DA COS6009SAO PAULO61080540900062250521QBXQ88M7uGTVsL2gcots163046DFA</pre><button class="copiar" data-copy="payload">Copiar Pix copia e cola</button><p style="margin-top:1rem">Favorecido esperado na confirmação do banco: <strong>66.360.331 RODRIGO DA COS</strong></p><p>Confira sempre o favorecido antes de confirmar. O valor é livre.</p></section>
+<section class="card"><h2>Fora do Brasil</h2><p>O canal internacional está em ativação. A rota escolhida é GitHub Sponsors para apoio recorrente e internacional, com PayPal empresarial da Draxyrius como alternativa.</p><p>Assim que os links estiverem aprovados e testados, eles entram nesta página e no botão Sponsor do repositório.</p><p>Enquanto isso, quem está fora do Brasil pode divulgar o projeto, testar em hardware real, relatar defeitos, melhorar documentação e propor wallpapers.</p><p><a href="https://github.com/Draxyrius/drx-os">Acompanhar no GitHub</a></p></section>
+</div>
+<h2>Transparência</h2>
+<p>Apoio financeiro é voluntário. Ele não compra suporte prioritário, não promete recurso específico e não transforma o DRX OS em produto com garantia comercial. Consultoria, implantação, treinamento e suporte contratado são combinados separadamente com a Draxyrius Tecnologia.</p>
+<p>O DRX OS nunca pede senha, código de autenticação ou pagamento por mensagem privada. Se alguém pedir, desconfie e confira esta página oficial.</p>
+<p>Obrigado por ajudar a manter computadores vivos. A máquina mais verde é aquela que já existe.</p>
+</main>
+<footer><p>© 2026 Projeto DRX OS. Arquitetado por Rodrigo da Costa (Draxyrius).</p><p><a href="../">Voltar ao site</a> · <a href="../origens/">História do projeto</a></p></footer>
+<script>
+(function(){var b=document.getElementById("tema-btn");function sync(){b.setAttribute("aria-pressed",document.documentElement.classList.contains("claro"))}b.addEventListener("click",function(){var claro=document.documentElement.classList.toggle("claro");try{localStorage.setItem("drx-tema",claro?"claro":"escuro")}catch(e){}sync()});sync();document.querySelectorAll("[data-copy]").forEach(function(btn){btn.addEventListener("click",function(){var el=document.getElementById(btn.getAttribute("data-copy"));var text=el.textContent.trim();if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(text).then(function(){btn.textContent="Copiado"})}else{var r=document.createRange();r.selectNodeContents(el);var s=window.getSelection();s.removeAllRanges();s.addRange(r);document.execCommand("copy");btn.textContent="Copiado"}})})})();
+</script>
+</body>
+</html>

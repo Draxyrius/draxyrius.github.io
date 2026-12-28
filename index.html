@@ -51,7 +51,7 @@ code{font-family:var(--mono);color:var(--accent-strong)}
   <div class="logo">DRX <span class="os">OS</span></div>
   <div class="nav-links">
     <a href="#recursos">Recursos</a><a href="#baixar">Baixar</a><a href="#ferramentas">Ferramentas</a>
-    <a href="#comunidade">Comunidade</a><a href="https://github.com/Draxyrius/drx-os">GitHub</a>
+    <a href="#comunidade">Comunidade</a><a href="apoie/">Apoie</a><a href="https://github.com/Draxyrius/drx-os">GitHub</a>
     <button class="tema" id="tema-btn" aria-pressed="false">Tema claro/escuro</button>
   </div>
 </nav>
@@ -102,9 +102,17 @@ code{font-family:var(--mono);color:var(--accent-strong)}
     <div class="card"><h3>Hardware testado</h3><p>De PCs DDR2 resgatados de doações ao FX-6300: hardware real testado direto no metal.</p><p><a href="https://github.com/Draxyrius/drx-os/blob/main/docs/hardware-testado.md">Ver a tabela</a></p></div>
   </div>
 </section>
+<section class="alt" id="apoie">
+  <h2>Apoie o DRX OS</h2>
+  <p class="sub">Projeto livre também precisa pagar tempo, teste, documentação e laboratório.</p>
+  <div class="light">
+    <p>Se o DRX OS ajudou você a manter um computador vivo, considere apoiar a manutenção do projeto. No Brasil, o canal principal é o Pix da Draxyrius Tecnologia. Fora do Brasil, o canal internacional está em ativação pelo GitHub Sponsors, com PayPal empresarial como alternativa.</p>
+    <p style="margin-top:1.4rem"><a class="btn" href="apoie/">Abrir página de apoio</a></p>
+  </div>
+</section>
 <footer>
   <p>© 2026 Projeto DRX OS. Arquitetado por Rodrigo da Costa (Draxyrius).</p>
-  <p>Software livre. Sem rastreamento, sem telemetria. <a href="origens/">História do projeto</a></p>
+  <p>Software livre. Sem rastreamento, sem telemetria. <a href="origens/">História do projeto</a> · <a href="apoie/">Apoie o projeto</a></p>
 </footer>
 <script>
 (function(){var b=document.getElementById("tema-btn");function sync(){b.setAttribute("aria-pressed",document.documentElement.classList.contains("claro"))}b.addEventListener("click",function(){var claro=document.documentElement.classList.toggle("claro");try{localStorage.setItem("drx-tema",claro?"claro":"escuro")}catch(e){}sync()});sync()})();
