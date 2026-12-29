@@ -1,0 +1,23 @@
+Architectures: amd64
+Codename: trixie
+Components: main
+Date: Tue, 29 Dec 2026 08:15:49 +0000
+Label: DRX OS
+Origin: DRX OS
+Suite: trixie
+MD5Sum:
+ 391384f298814b840c5b7db66f40ba29              136 Release
+ d41d8cd98f00b204e9800998ecf8427e                0 main/binary-amd64/Packages
+ 1ff2957fc3003b22ae9181f605a69a8d               29 main/binary-amd64/Packages.gz
+SHA1:
+ dcfd73f7b67bfe69b809559ae7d483608ccc5419              136 Release
+ da39a3ee5e6b4b0d3255bfef95601890afd80709                0 main/binary-amd64/Packages
+ 23f36ed4f27e0b45171e47177bff5916a13bd891               29 main/binary-amd64/Packages.gz
+SHA256:
+ fdf9f6716860fddd958cecebf4f630803ae999ee769ac2efc0c68990f398837b              136 Release
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855                0 main/binary-amd64/Packages
+ 389f0d5b709392c230b20f371e450eb7b9b924c86780f1e86d0cdb540a0fd0fd               29 main/binary-amd64/Packages.gz
+SHA512:
+ 17b676baa5de8308f4163b077ed0c1cc3c10fcda0f4a35c0d2fe158f056c8a5bbc8379cafced383dbf068367ab63c352328b90cef1ff05508739e772f5d73c08              136 Release
+ cf83e1357eefb8bdf1542850d66d8007d620e4050b5715dc83f4a921d36ce9ce47d0d13c5d85f2b0ff8318d2877eec2f63b931bd47417a81a538327af927da3e                0 main/binary-amd64/Packages
+ 53e4ff08e4dc1c29bb66aecbde849185e59138abcdc434fc279802d916f77c6cd8c5215864cf7c0ac06c0bee0e5fbe7ce7695a6ca2e2d0f2de2fcaa645a2d869               29 main/binary-amd64/Packages.gz
